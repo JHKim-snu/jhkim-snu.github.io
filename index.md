@@ -131,7 +131,10 @@ Thesis: *Large-Scale Tiny Face Detection using Multi-Task Cascaded Convolutional
 <h2 class="pubt">MicroVLA: Edge-Deployable Vision Language Action at 10M Parameters</h2>
 <p class="pubd">
     <span class="authors">Ngseo Kim, <span class="u">Junghyun Kim</span>, Gi-Cheon Kang<sup>&dagger;</sup>, Youngjae Yu<sup>&dagger;</sup>, Byoung-Tak Zhang<sup>&dagger;</sup></span><br>
-    <span class="conf">RSS 2026 L2P workshop</span><br>
+    <span class="conf">RSS 2026 Lab-to-Production Workshop</span><br>
+    <span class="links">
+        <a target="_blank" href="https://openreview.net/forum?id=hpx4c5nDsy">Paper</a>
+    </span>
 </p>
 <hr>
 
@@ -151,7 +154,7 @@ Thesis: *Large-Scale Tiny Face Detection using Multi-Task Cascaded Convolutional
 <h2 class="pubt">RefineGround: From Noisy Similarity to Discriminative Grounding for Zero-shot Video Moment Retrieval</h2>
 <p class="pubd">
     <span class="authors">Jangha Lee, Junbin Xiao, <span class="u">Junghyun Kim</span>, Byoung-Tak Zhang<sup>&dagger;</sup>, Minjoon Jung<sup>&dagger;</sup></span><br>
-    <span class="conf">Under Review</span><br>
+    <span class="conf">ECCV 2026 Workshop on Multimodal Large Language Models for Unified Comprehension and Generation</span><br>
 </p>
 <hr>
 
@@ -192,7 +195,6 @@ Thesis: *Large-Scale Tiny Face Detection using Multi-Task Cascaded Convolutional
     <span class="conf">International Conference on Robotics &amp; Automation (ICRA 2025)</span><br>
     <span class="links">
         <a target="_blank" href="https://arxiv.org/abs/2404.15190">Paper</a>
-        <a target="_blank" href="">Code</a>
     </span>
 </p>
 <!-- <img src="/img/Socratic_overview_figure.png"> -->
