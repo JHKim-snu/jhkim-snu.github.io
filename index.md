@@ -154,7 +154,7 @@ Thesis: *Large-Scale Tiny Face Detection using Multi-Task Cascaded Convolutional
 <h2 class="pubt">RefineGround: From Noisy Similarity to Discriminative Grounding for Zero-shot Video Moment Retrieval</h2>
 <p class="pubd">
     <span class="authors">Jangha Lee, Junbin Xiao, <span class="u">Junghyun Kim</span>, Byoung-Tak Zhang<sup>&dagger;</sup>, Minjoon Jung<sup>&dagger;</sup></span><br>
-    <span class="conf">ECCV 2026 Workshop on Multimodal Large Language Models for Unified Comprehension and Generation</span><br>
+    <span class="conf">Under Review</span><br>
 </p>
 <hr>
 
